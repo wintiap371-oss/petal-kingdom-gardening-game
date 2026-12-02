@@ -1,8 +1,8 @@
 # 🌸 Petal Kingdom — A Gardening Game
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff6b9d)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Best Gardening Game](https://img.shields.io/badge/competition-best--gardening--game-7dd8a6)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![License: MIT](https://img.shields.io/badge/License-MIT-ffd93d)](LICENSE)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/wintiap371-oss/petal-kingdom-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/wintiap371-oss/petal-kingdom-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 **Petal Kingdom** is an original 2D pixel-art gardening game built for the
 [make.fun Best Gardening Game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200)
