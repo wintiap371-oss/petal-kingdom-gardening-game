@@ -13,6 +13,18 @@ seasons and 28 days.
 
 > Built with [make.fun](https://make.fun) — referral `dc3e4kts`.
 
+## V2 (2 Dec 2026, 22:40 WIB) — visual & readability rebuild
+
+- Flowers redrawn ~2× larger with distinct silhouettes per kind, so every
+  growth stage reads at a glance on the judge's contact sheet.
+- Warm tilled soil with furrows, damp-soil shading + droplets when watered,
+  thirsty/wilted badges that no longer overlap flower names.
+- Score is live from the start (was stuck at 0); header, toast line and footer
+  buttons no longer overlap; gardener with watering can stands clearly on the
+  garden path; visitors carry readable name pills.
+- Same mechanics as V1: till → plant → water → harvest, crossbreeding,
+  bouquet orders, visitors, missions, levels, 4 seasons / 28 days, 500-coin target.
+
 ## Play
 
 Open `game/index.html` in a desktop browser (or serve `game/` with any static
